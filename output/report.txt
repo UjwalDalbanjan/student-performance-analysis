@@ -1,9 +1,18 @@
+Results from CSV
 Asha 394 78.8 Pass
 Ravi 249 49.8 Fail
 Meena 455 91.0 Pass
 Kiran 161 40.25 Fail
 John 352 70.4 Pass
 Sara 409 81.8 Pass
+Results from Excel
+Asha 394 78.8 Pass
+Ravi 249 49.8 Fail
+Meena 455 91.0 Pass
+Kiran 161 40.25 Fail
+John 352 70.4 Pass
+Sara 409 81.8 Pass
+Subject statistics
 maths mean: 66.0 highest: 92 lowest: 33
 physics mean: 63.67 highest: 89 lowest: 38
 python mean: 78.6 highest: 95 lowest: 56
